@@ -207,7 +207,7 @@ At the common 9.4 ns clock constraint, approximately 106 MHz, the study reports 
 | Configuration | Total cell area (µm²) | Change vs. base processor |
 |---|---:|---:|
 | Base processor | 664,838 | Reference |
-| Processor + `MUL` | 800,120 | +20.4% |
+| Processor + `MUL` | 800,120 | +20.3% |
 | 8-mul Custom-0 | 882,466 | +32.7% |
 | 4-mul folded | 843,557 | +26.9% |
 | 1-mul MAC | 745,318 | +12.1% |
