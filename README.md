@@ -161,7 +161,7 @@ The accompanying study reports the following verification process:
 The regression testbench and `run_regression.sh` referenced in the study are not included in this RTL snapshot, so those functional results cannot currently be reproduced from this repository alone. As a packaging check, all six source sets do elaborate successfully with Icarus Verilog 12.0.
 
 ## ASIC synthesis methodology
-> PPA results were measured before the register file was changed from falling-edge to rising-edge writes.
+> PPA results were measured in May 2026, before later changes to the load-use stall logic, the sum widths (20 to 19 bits in configurations 3-5) and the register file write edge.
 
 The primary synthesis study used:
 
