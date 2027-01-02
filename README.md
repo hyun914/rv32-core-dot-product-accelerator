@@ -51,7 +51,7 @@ Each directory is a self-contained source snapshot. Select one directory, read a
 
 ## Accelerator microarchitectures
 
-Each accelerator stores two vectors in internal signed INT8 buffers. Four elements are packed into each 32-bit load word, with bits `[7:0]` mapped to the first element, so two transfers load each eight-element vector. The dot product is accumulated internally with 20-bit signed precision and returned as a signed 32-bit result.
+Each accelerator stores two vectors in internal signed INT8 buffers. Four elements are packed into each 32-bit load word, with bits `[7:0]` mapped to the first element, so two transfers load each eight-element vector. The dot product is accumulated internally with 19-bit signed precision (20-bit in configuration 6) and returned as a signed 32-bit result.
 
 ### Eight-multiplier parallel architecture
 
