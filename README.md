@@ -189,6 +189,8 @@ The reported values are synthesis-level estimates, not post-layout measurements 
 | 1-mul MAC | 25 | 34.2x | 2.24x |
 | MMIO 8-mul | 21 | 40.8x | 2.67x |
 
+The cycle counts above use operands built from `li` constants. When the operands are read from data memory with four `lw` instructions, the counts are 52 for the `MUL` baseline, and 14 (8 multipliers), 15 (4), 21 (1) and 17 (MMIO) for the accelerators.
+
 The processor + `MUL` configuration is the fairer general-purpose baseline because the base implementation performs multiplication in software. Against that baseline, the parallel accelerator reduces the measured latency from 56 to 18 cycles.
 
 At the common 9.4 ns clock constraint, approximately 106 MHz, the study reports the following operation rates and energy efficiencies using its stated operation-count convention:
